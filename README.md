@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/AyoseMedina/StockPilot/blob/main/README.es.md">Español</a> &nbsp; · &nbsp; <strong>English</strong></p>
+
 ![StockPilot — fictional snapshot of six stores with 168 units, 133 on display and 35 in reserve](./overview.svg)
 
 # StockPilot · Retail inventory case study
