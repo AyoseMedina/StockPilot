@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="615" viewBox="0 0 1080 615">
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0a1225"/><stop offset="1" stop-color="#3c2533"/></linearGradient></defs>
+<rect width="1080" height="615" rx="25" fill="url(#bg)"/>
+<g font-family="Arial, sans-serif">
+<text x="44" y="52" font-size="18" fill="#ffc068" font-weight="700" text-anchor="start">AYOSE MEDINA    /    02    RETAIL ANALYTICS</text>
+<text x="40" y="132" font-size="78" fill="white" font-weight="700" text-anchor="start">StockPilot</text>
+<text x="44" y="174" font-size="27" fill="#c8d6ed" font-weight="400" text-anchor="start">Inventory visibility across retail stores</text>
+<path d="M665 62 C785 -60 860 250 1030 57" stroke="#ffc068" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 72 C785 -36 860 228 1030 66" stroke="#ffc068" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 82 C785 -12 860 206 1030 75" stroke="#ffc068" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 92 C785 12 860 184 1030 84" stroke="#ffc068" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 102 C785 36 860 162 1030 93" stroke="#ffc068" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 112 C785 60 860 140 1030 102" stroke="#ffc068" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 122 C785 84 860 118 1030 111" stroke="#fa8186" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 132 C785 108 860 96 1030 120" stroke="#fa8186" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 142 C785 132 860 74 1030 129" stroke="#fa8186" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 152 C785 156 860 52 1030 138" stroke="#fa8186" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 162 C785 180 860 30 1030 147" stroke="#fa8186" stroke-width="2.5" opacity=".8" fill="none"/>
+<rect x="22" y="205" width="1036" height="388" rx="18" fill="#101b2f"/>
+<text x="49" y="248" font-size="26" fill="white" font-weight="700" text-anchor="start">Store snapshot</text><text x="1028" y="247" font-size="17" fill="#ffce87" font-weight="700" text-anchor="end">ILLUSTRATION  /  FICTIONAL DATA</text>
+<rect x="48" y="268" width="313" height="94" rx="12" fill="#1e2d46"/><text x="67" y="298" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="start">Units on hand</text><text x="66" y="344" font-size="41" fill="white" font-weight="700" text-anchor="start">168</text>
+<rect x="381" y="268" width="313" height="94" rx="12" fill="#1e2d46"/><text x="400" y="298" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="start">On display</text><text x="399" y="344" font-size="41" fill="#ffc068" font-weight="700" text-anchor="start">133</text>
+<rect x="714" y="268" width="313" height="94" rx="12" fill="#1e2d46"/><text x="733" y="298" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="start">In reserve</text><text x="732" y="344" font-size="41" fill="#fa8186" font-weight="700" text-anchor="start">35</text>
+<rect x="93" y="407" width="78" height="128" fill="#ffc068"/><rect x="93" y="391" width="78" height="16" fill="#fa8186"/><text x="132" y="383" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">36</text><text x="132" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">A</text>
+<rect x="256" y="459" width="78" height="76" fill="#ffc068"/><rect x="256" y="423" width="78" height="36" fill="#fa8186"/><text x="295" y="415" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">28</text><text x="295" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">B</text>
+<rect x="419" y="431" width="78" height="104" fill="#ffc068"/><rect x="419" y="411" width="78" height="20" fill="#fa8186"/><text x="458" y="403" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">31</text><text x="458" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">C</text>
+<rect x="583" y="487" width="78" height="48" fill="#ffc068"/><rect x="583" y="459" width="78" height="28" fill="#fa8186"/><text x="622" y="451" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">19</text><text x="622" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">D</text>
+<rect x="746" y="423" width="78" height="112" fill="#ffc068"/><rect x="746" y="415" width="78" height="8" fill="#fa8186"/><text x="785" y="407" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">30</text><text x="785" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">E</text>
+<rect x="909" y="471" width="78" height="64" fill="#ffc068"/><rect x="909" y="439" width="78" height="32" fill="#fa8186"/><text x="948" y="431" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">24</text><text x="948" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">F</text>
+</g></svg>
